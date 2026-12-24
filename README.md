@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hey folks, I'm Helsinki436 🪐
 
-<!--
-**Helsinki436/Helsinki436** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · native Portuguese, learning Hebrew
 
-Here are some ideas to get you started:
+> Hi everyone, I'm a hobbyist developer. Currently learning PHP. Coding in Python & SQL. Never far from writing. 🎧 ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I have rewritten this README more than once.
+
+### What I'm up to
+
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning Swift and OCaml
+- 🧪 Exploring Python
+
+### Things I'm into
+
+- databases
+- web performance
+- CSS
+
+### Who am I
+
+- 💬 Ask me about databases
+- 🌱 Learning Polish and Latvian
+
+### Daily drivers
+
+- C
+- Go
+- Kotlin
+- Python, Go & Rust
+- Bash
+- Java & Kotlin
+- Swift & iOS
